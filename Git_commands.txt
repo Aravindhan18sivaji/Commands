@@ -1,0 +1,15 @@
+mkdir GenAI_projects
+cd GenAI_projects
+git init
+git checkout -b git_commands_base
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/Aravindhan18sivaji/GenAI_projects.git
+git push -u origin git_commands_base
+
+
+
+if no branch push the files
+
+
+git push -u origin master:commands
